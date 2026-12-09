@@ -116,19 +116,9 @@ function banner(t) {
 
 // ------------------------------------------------------------------ cards
 const CW = 600
-const CH = 330
+const CH = 272
 
-function card(t, { name, tag, line, chips, art }) {
-  let cx = 32
-  const chipEls = chips
-    .map((c) => {
-      const w = c.length * 8.6 + 26
-      const el = `<rect x="${cx}" y="272" width="${w}" height="32" rx="16" fill="none" stroke="${t.strong}"/>
-      <text x="${cx + w / 2}" y="293" text-anchor="middle" class="mono muted" font-size="14">${esc(c)}</text>`
-      cx += w + 8
-      return el
-    })
-    .join('')
+function card(t, { name, tag, line, art }) {
   const [l1, l2] = line
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${CW}" height="${CH}" viewBox="0 0 ${CW} ${CH}">
   ${style(t)}
@@ -141,7 +131,6 @@ function card(t, { name, tag, line, chips, art }) {
   <text x="${CW - 32}" y="178" text-anchor="end" class="mono acc" font-size="13" letter-spacing="1.5">${esc(tag.toUpperCase())}</text>
   <text x="32" y="216" class="sans text" font-size="19">${esc(l1)}</text>
   ${l2 ? `<text x="32" y="243" class="sans text" font-size="19">${esc(l2)}</text>` : ''}
-  ${chipEls}
 </svg>`
 }
 
@@ -223,7 +212,6 @@ const PROJECTS = [
     name: 'nexus',
     tag: 'architecture',
     line: ['subword execution for rv32i: 8 threads', 'share 32-bit lanes of 8-bit slices.'],
-    chips: ['rv32i', '8 threads', 'fpga'],
     art: nexusArt,
   },
   {
@@ -231,7 +219,6 @@ const PROJECTS = [
     name: 'vtrim',
     tag: 'devices',
     line: ['post-fab vth trimming for stacked cfets,', 'via a ferroelectric trim electrode.'],
-    chips: ['cfet', 'hzo', 'simulation'],
     art: vtrimArt,
   },
   {
@@ -239,7 +226,6 @@ const PROJECTS = [
     name: 'crosslayer',
     tag: 'verification',
     line: ['contract testing at the hardware /', 'software boundary, on real runs.'],
-    chips: ['python', 'rtl', '7 faults caught'],
     art: crosslayerArt,
   },
   {
@@ -247,14 +233,55 @@ const PROJECTS = [
     name: 'regdrift',
     tag: 'tooling',
     line: ['catches register-map changes that', 'break firmware, before they merge.'],
-    chips: ['cmsis-svd', '22 rules', 'pypi'],
     art: regdriftArt,
   },
 ]
 
+
+// ------------------------------------------------------------------ about
+const NOW = [
+  ['ml researcher', 'live lab, texas a&m'],
+  ['architecture', 'rev silicon'],
+  ['consultancy team', 'aggies create'],
+]
+const STACK = [
+  ['hardware', 'systemverilog · verilog · vivado · kicad'],
+  ['software', 'python · c++ · typescript'],
+  ['ml', 'pytorch · onnx runtime'],
+]
+
+function about(t) {
+  const W = 1200
+  const H = 300
+  const rows = (items, x, y0, labelW) =>
+    items
+      .map(
+        ([a, b], i) => `<text x="${x}" y="${y0 + i * 34}" class="sans" font-size="18">
+      <tspan class="${labelW ? 'muted' : 'ink'}">${esc(a)}</tspan>${
+        labelW ? `<tspan x="${x + labelW}" class="ink">${esc(b)}</tspan>` : `<tspan class="muted"> · ${esc(b)}</tspan>`
+      }</text>`,
+      )
+      .join('')
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">
+  ${style(t)}
+  <rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="18" fill="${t.surface}" stroke="${t.line}"/>
+
+  <text x="56" y="62" class="mono acc" font-size="13" letter-spacing="3">ABOUT</text>
+  <text x="56" y="104" class="sans ink" font-size="24" letter-spacing="-0.4">building hardware for ai, from architecture to silicon.</text>
+  <text x="56" y="152" class="mono muted" font-size="12" letter-spacing="2.5">NOW</text>
+  ${rows(NOW, 56, 186)}
+
+  <path d="M716 48 V${H - 48}" stroke="${t.line}"/>
+
+  <text x="760" y="62" class="mono acc" font-size="13" letter-spacing="3">STACK</text>
+  ${rows(STACK, 760, 112, 104)}
+</svg>`
+}
+
 mkdirSync('assets', { recursive: true })
 for (const [mode, t] of Object.entries(THEMES)) {
   writeFileSync(`assets/banner-${mode}.svg`, banner(t))
+  writeFileSync(`assets/about-${mode}.svg`, about(t))
   for (const p of PROJECTS) writeFileSync(`assets/${p.file}-${mode}.svg`, card(t, p))
 }
-console.log('wrote', 2 * (1 + PROJECTS.length), 'svgs')
+console.log('wrote', 2 * (2 + PROJECTS.length), 'svgs')

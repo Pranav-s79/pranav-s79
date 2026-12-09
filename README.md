@@ -5,6 +5,13 @@
 
 <br>
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Pranav-s79/pranav-s79/main/assets/about-dark.svg">
+  <img src="https://raw.githubusercontent.com/Pranav-s79/pranav-s79/main/assets/about-light.svg" alt="about: building hardware for ai. now: ml researcher at live lab, architecture at rev silicon, consultancy team at aggies create. stack: systemverilog, verilog, vivado, kicad, python, c++, typescript, pytorch, onnx runtime." width="100%">
+</picture>
+
+<br>
+
 <p align="center">
 <a href="https://github.com/Pranav-s79/Nexus"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Pranav-s79/pranav-s79/main/assets/nexus-dark.svg"><img src="https://raw.githubusercontent.com/Pranav-s79/pranav-s79/main/assets/nexus-light.svg" alt="nexus: subword execution for rv32i" width="49%"></picture></a>
 <a href="https://github.com/Rev-Silicon/VTrim"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Pranav-s79/pranav-s79/main/assets/vtrim-dark.svg"><img src="https://raw.githubusercontent.com/Pranav-s79/pranav-s79/main/assets/vtrim-light.svg" alt="vtrim: post-fab vth trimming for stacked cfets" width="49%"></picture></a>
