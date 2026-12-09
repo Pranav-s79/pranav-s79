@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="330" viewBox="0 0 600 330">
+  <style>
+    .ink{fill:#f2eee7} .text{fill:#d6d2cb} .muted{fill:#8f8b84} .acc{fill:#c3a17d}
+    .sans{font-family:'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif} .mono{font-family:'JetBrains Mono','SFMono-Regular',Menlo,Consolas,'Liberation Mono',monospace}
+    .box{fill:#202425;stroke:#434849;stroke-width:1.2}
+    .box-acc{fill:rgba(195,161,125,0.14);stroke:#c3a17d;stroke-width:1.4}
+    .wire{fill:none;stroke:#8f8b84;stroke-width:1.3}
+    .wire-acc{fill:none;stroke:#c3a17d;stroke-width:1.8}
+    .faint{fill:none;stroke:#2e3233;stroke-width:1}
+    @media (prefers-reduced-motion: reduce){ .pulse{display:none} }
+  </style>
+  <rect x="0.5" y="0.5" width="599" height="329" rx="16" fill="#202425" stroke="#2e3233"/>
+  <rect x="1" y="1" width="598" height="128" rx="15" fill="#151819"/>
+  <rect x="1" y="110" width="598" height="19" fill="#151819"/>
+  <path d="M1 129 H599" stroke="#2e3233"/>
+  <g><rect x="216" y="16" width="168" height="98" rx="6" fill="none" stroke="#434849" stroke-dasharray="3 3"/>
+  <rect x="232" y="30" width="136" height="12" rx="3" class="box"/>
+    <text x="224" y="40" text-anchor="end" class="mono muted" font-size="10.5">n</text><rect x="232" y="48" width="136" height="12" rx="3" class="box"/>
+    <text x="224" y="58" text-anchor="end" class="mono muted" font-size="10.5">n</text><rect x="232" y="76" width="136" height="12" rx="3" class="box"/>
+    <text x="224" y="86" text-anchor="end" class="mono muted" font-size="10.5">p</text><rect x="232" y="94" width="136" height="12" rx="3" class="box"/>
+    <text x="224" y="104" text-anchor="end" class="mono muted" font-size="10.5">p</text>
+  <rect x="368" y="26" width="10" height="84" rx="2" class="box-acc"/>
+  <path class="wire-acc" d="M378 68 H430"/>
+  <text x="436" y="64" class="mono acc" font-size="10.5">HZO trim</text>
+  <text x="436" y="80" class="mono muted" font-size="10.5">Δvth</text>
+  <circle class="pulse" cx="404" cy="68" r="3.2" fill="#c3a17d"><animate attributeName="opacity" values="0;1;0" dur="2.4s" repeatCount="indefinite"/></circle></g>
+  <text x="32" y="180" class="sans ink" font-size="32" font-weight="600" letter-spacing="-0.6">vtrim</text>
+  <text x="568" y="178" text-anchor="end" class="mono acc" font-size="13" letter-spacing="1.5">DEVICES</text>
+  <text x="32" y="216" class="sans text" font-size="19">post-fab vth trimming for stacked cfets,</text>
+  <text x="32" y="243" class="sans text" font-size="19">via a ferroelectric trim electrode.</text>
+  <rect x="32" y="272" width="60.4" height="32" rx="16" fill="none" stroke="#434849"/>
+      <text x="62.2" y="293" text-anchor="middle" class="mono muted" font-size="14">cfet</text><rect x="100.4" y="272" width="51.8" height="32" rx="16" fill="none" stroke="#434849"/>
+      <text x="126.30000000000001" y="293" text-anchor="middle" class="mono muted" font-size="14">hzo</text><rect x="160.2" y="272" width="112" height="32" rx="16" fill="none" stroke="#434849"/>
+      <text x="216.2" y="293" text-anchor="middle" class="mono muted" font-size="14">simulation</text>
+</svg>

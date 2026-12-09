@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="330" viewBox="0 0 600 330">
+  <style>
+    .ink{fill:#232323} .text{fill:#3d3a35} .muted{fill:#7a756b} .acc{fill:#987047}
+    .sans{font-family:'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif} .mono{font-family:'JetBrains Mono','SFMono-Regular',Menlo,Consolas,'Liberation Mono',monospace}
+    .box{fill:#fffefa;stroke:#cfc7b9;stroke-width:1.2}
+    .box-acc{fill:rgba(152,112,71,0.12);stroke:#987047;stroke-width:1.4}
+    .wire{fill:none;stroke:#7a756b;stroke-width:1.3}
+    .wire-acc{fill:none;stroke:#987047;stroke-width:1.8}
+    .faint{fill:none;stroke:#e2ddd3;stroke-width:1}
+    @media (prefers-reduced-motion: reduce){ .pulse{display:none} }
+  </style>
+  <rect x="0.5" y="0.5" width="599" height="329" rx="16" fill="#fffefa" stroke="#e2ddd3"/>
+  <rect x="1" y="1" width="598" height="128" rx="15" fill="#ede9e1"/>
+  <rect x="1" y="110" width="598" height="19" fill="#ede9e1"/>
+  <path d="M1 129 H599" stroke="#e2ddd3"/>
+  <g><rect x="150" y="18" width="300" height="34" rx="4" class="box"/>
+  <text x="300" y="40" text-anchor="middle" class="mono muted" font-size="11.5">software</text>
+  <rect x="150" y="80" width="300" height="34" rx="4" class="box"/>
+  <text x="300" y="102" text-anchor="middle" class="mono muted" font-size="11.5">hardware</text>
+  <path d="M150 66 H450" stroke="#987047" stroke-dasharray="4 4" stroke-width="1.4"/>
+  <rect x="193" y="59" width="14" height="14" rx="3" class="box-acc"/><path d="M197 66 l2.5 3 l4.5 -5.5" fill="none" stroke="#987047" stroke-width="1.5"/><rect x="253" y="59" width="14" height="14" rx="3" class="box-acc"/><path d="M257 66 l2.5 3 l4.5 -5.5" fill="none" stroke="#987047" stroke-width="1.5"/><rect x="333" y="59" width="14" height="14" rx="3" class="box-acc"/><path d="M337 66 l2.5 3 l4.5 -5.5" fill="none" stroke="#987047" stroke-width="1.5"/><rect x="393" y="59" width="14" height="14" rx="3" class="box-acc"/><path d="M397 66 l2.5 3 l4.5 -5.5" fill="none" stroke="#987047" stroke-width="1.5"/>
+  <circle class="pulse" r="3.2" fill="#987047"><animateMotion dur="3s" begin="0s" repeatCount="indefinite" path="M150 66 H450"/></circle></g>
+  <text x="32" y="180" class="sans ink" font-size="32" font-weight="600" letter-spacing="-0.6">crosslayer</text>
+  <text x="568" y="178" text-anchor="end" class="mono acc" font-size="13" letter-spacing="1.5">VERIFICATION</text>
+  <text x="32" y="216" class="sans text" font-size="19">contract testing at the hardware /</text>
+  <text x="32" y="243" class="sans text" font-size="19">software boundary, on real runs.</text>
+  <rect x="32" y="272" width="77.6" height="32" rx="16" fill="none" stroke="#cfc7b9"/>
+      <text x="70.8" y="293" text-anchor="middle" class="mono muted" font-size="14">python</text><rect x="117.6" y="272" width="51.8" height="32" rx="16" fill="none" stroke="#cfc7b9"/>
+      <text x="143.5" y="293" text-anchor="middle" class="mono muted" font-size="14">rtl</text><rect x="177.39999999999998" y="272" width="155" height="32" rx="16" fill="none" stroke="#cfc7b9"/>
+      <text x="254.89999999999998" y="293" text-anchor="middle" class="mono muted" font-size="14">7 faults caught</text>
+</svg>

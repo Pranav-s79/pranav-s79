@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="330" viewBox="0 0 600 330">
+  <style>
+    .ink{fill:#232323} .text{fill:#3d3a35} .muted{fill:#7a756b} .acc{fill:#987047}
+    .sans{font-family:'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif} .mono{font-family:'JetBrains Mono','SFMono-Regular',Menlo,Consolas,'Liberation Mono',monospace}
+    .box{fill:#fffefa;stroke:#cfc7b9;stroke-width:1.2}
+    .box-acc{fill:rgba(152,112,71,0.12);stroke:#987047;stroke-width:1.4}
+    .wire{fill:none;stroke:#7a756b;stroke-width:1.3}
+    .wire-acc{fill:none;stroke:#987047;stroke-width:1.8}
+    .faint{fill:none;stroke:#e2ddd3;stroke-width:1}
+    @media (prefers-reduced-motion: reduce){ .pulse{display:none} }
+  </style>
+  <rect x="0.5" y="0.5" width="599" height="329" rx="16" fill="#fffefa" stroke="#e2ddd3"/>
+  <rect x="1" y="1" width="598" height="128" rx="15" fill="#ede9e1"/>
+  <rect x="1" y="110" width="598" height="19" fill="#ede9e1"/>
+  <path d="M1 129 H599" stroke="#e2ddd3"/>
+  <g><text x="130" y="22" class="mono muted" font-size="10.5">v1</text><rect x="130" y="30" width="110" height="18" rx="2" class="box"/>
+        <text x="138" y="43" class="mono muted" font-size="10">CTRL</text><rect x="130" y="52" width="110" height="18" rx="2" class="box-acc"/>
+        <text x="138" y="65" class="mono acc" font-size="10">STATUS</text><rect x="130" y="74" width="110" height="18" rx="2" class="box"/>
+        <text x="138" y="87" class="mono muted" font-size="10">DATA</text><rect x="130" y="96" width="110" height="18" rx="2" class="box"/>
+        <text x="138" y="109" class="mono muted" font-size="10">IRQ</text><text x="360" y="22" class="mono muted" font-size="10.5">v2</text><rect x="360" y="30" width="110" height="18" rx="2" class="box"/>
+        <text x="368" y="43" class="mono muted" font-size="10">CTRL</text><rect x="360" y="52" width="110" height="18" rx="2" class="box"/>
+        <text x="368" y="65" class="mono muted" font-size="10">DATA</text><rect x="360" y="74" width="110" height="18" rx="2" class="box-acc"/>
+        <text x="368" y="87" class="mono acc" font-size="10">STATUS</text><rect x="360" y="96" width="110" height="18" rx="2" class="box"/>
+        <text x="368" y="109" class="mono muted" font-size="10">IRQ</text>
+  <path class="wire-acc" d="M240 61 C300 61 300 83 358 83"/>
+  <text x="300" y="118" text-anchor="middle" class="mono acc" font-size="10.5">0x8 → 0xC · breaking</text></g>
+  <text x="32" y="180" class="sans ink" font-size="32" font-weight="600" letter-spacing="-0.6">regdrift</text>
+  <text x="568" y="178" text-anchor="end" class="mono acc" font-size="13" letter-spacing="1.5">TOOLING</text>
+  <text x="32" y="216" class="sans text" font-size="19">catches register-map changes that</text>
+  <text x="32" y="243" class="sans text" font-size="19">break firmware, before they merge.</text>
+  <rect x="32" y="272" width="103.39999999999999" height="32" rx="16" fill="none" stroke="#cfc7b9"/>
+      <text x="83.69999999999999" y="293" text-anchor="middle" class="mono muted" font-size="14">cmsis-svd</text><rect x="143.39999999999998" y="272" width="94.8" height="32" rx="16" fill="none" stroke="#cfc7b9"/>
+      <text x="190.79999999999998" y="293" text-anchor="middle" class="mono muted" font-size="14">22 rules</text><rect x="246.2" y="272" width="60.4" height="32" rx="16" fill="none" stroke="#cfc7b9"/>
+      <text x="276.4" y="293" text-anchor="middle" class="mono muted" font-size="14">pypi</text>
+</svg>
